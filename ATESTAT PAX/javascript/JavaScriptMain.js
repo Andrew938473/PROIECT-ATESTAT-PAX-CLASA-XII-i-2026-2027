@@ -1,5 +1,4 @@
-
-    /* ======================================================================
+/* ======================================================================
        1. DATE INIȚIALE (16 produse realiste + 2 utilizatori + 3 comenzi)
        ====================================================================== */
     var CATEGORII = ['Procesoare', 'Plăci video', 'Plăci de bază', 'Memorii RAM', 'SSD / Stocare', 'Surse', 'Carcase', 'Răcire'];
@@ -11,22 +10,22 @@
     ];
 
     var produseInitiale = [
-      { id: 1, sku: 'CPU-5600', nume: 'AMD Ryzen 5 5600 Box', brand: 'AMD', categorie: 'Procesoare', pret: 599, pretVechi: 699, stoc: 12, garantie: '36 luni', specs: '6 nuclee / 12 fire, 3.5 GHz, Socket AM4', popularitate: 98 },
-      { id: 2, sku: 'CPU-7600', nume: 'AMD Ryzen 5 7600 Box', brand: 'AMD', categorie: 'Procesoare', pret: 949, pretVechi: 0, stoc: 8, garantie: '36 luni', specs: '6 nuclee / 12 fire, 3.8 GHz, Socket AM5', popularitate: 92 },
-      { id: 3, sku: 'CPU-12400F', nume: 'Intel Core i5-12400F Box', brand: 'Intel', categorie: 'Procesoare', pret: 649, pretVechi: 729, stoc: 6, garantie: '36 luni', specs: '6 nuclee / 12 fire, 2.5 GHz, LGA1700', popularitate: 95 },
-      { id: 4, sku: 'GPU-4060', nume: 'ASUS Dual GeForce RTX 4060 8GB', brand: 'ASUS', categorie: 'Plăci video', pret: 1599, pretVechi: 1749, stoc: 5, garantie: '36 luni', specs: '8GB GDDR6, 128-bit, DLSS 3', popularitate: 97 },
-      { id: 5, sku: 'GPU-7600', nume: 'Sapphire PULSE Radeon RX 7600 8GB', brand: 'Sapphire', categorie: 'Plăci video', pret: 1349, pretVechi: 0, stoc: 3, garantie: '36 luni', specs: '8GB GDDR6, RDNA 3, HDMI / 3x DP', popularitate: 86 },
-      { id: 6, sku: 'GPU-4070S', nume: 'Gigabyte GeForce RTX 4070 SUPER 12GB', brand: 'Gigabyte', categorie: 'Plăci video', pret: 3299, pretVechi: 3599, stoc: 2, garantie: '36 luni', specs: '12GB GDDR6X, Windforce 3X', popularitate: 94 },
-      { id: 7, sku: 'MB-B550', nume: 'MSI B550-A PRO ATX', brand: 'MSI', categorie: 'Plăci de bază', pret: 529, pretVechi: 599, stoc: 9, garantie: '36 luni', specs: 'Socket AM4, DDR4, 2x M.2 NVMe', popularitate: 88 },
-      { id: 8, sku: 'MB-B650', nume: 'Gigabyte B650 GAMING X AX', brand: 'Gigabyte', categorie: 'Plăci de bază', pret: 899, pretVechi: 0, stoc: 4, garantie: '36 luni', specs: 'Socket AM5, DDR5, Wi-Fi 6E', popularitate: 89 },
-      { id: 9, sku: 'RAM-16D4', nume: 'Kingston FURY Beast 16GB (2x8GB) DDR4', brand: 'Kingston', categorie: 'Memorii RAM', pret: 219, pretVechi: 259, stoc: 18, garantie: '60 luni', specs: '3200 MHz, CL16, Dual-Channel', popularitate: 96 },
-      { id: 10, sku: 'RAM-32D5', nume: 'Corsair Vengeance 32GB (2x16GB) DDR5', brand: 'Corsair', categorie: 'Memorii RAM', pret: 499, pretVechi: 0, stoc: 11, garantie: '60 luni', specs: '5600 MHz, CL36, AMD EXPO / XMP', popularitate: 91 },
-      { id: 11, sku: 'SSD-980P', nume: 'Samsung 980 PRO 1TB NVMe M.2', brand: 'Samsung', categorie: 'SSD / Stocare', pret: 449, pretVechi: 519, stoc: 10, garantie: '60 luni', specs: 'PCIe 4.0 x4, citire 7000 MB/s', popularitate: 99 },
-      { id: 12, sku: 'SSD-SN770', nume: 'WD Black SN770 1TB NVMe M.2', brand: 'Western Digital', categorie: 'SSD / Stocare', pret: 349, pretVechi: 0, stoc: 14, garantie: '60 luni', specs: 'PCIe 4.0, citire 5150 MB/s', popularitate: 90 },
-      { id: 13, sku: 'PSU-650W', nume: 'Seasonic B12 BC-650 650W', brand: 'Seasonic', categorie: 'Surse', pret: 319, pretVechi: 369, stoc: 7, garantie: '60 luni', specs: '80+ Bronze, ATX, protecții complete', popularitate: 87 },
-      { id: 14, sku: 'CASE-CC560', nume: 'Deepcool CC560 V2 Black', brand: 'Deepcool', categorie: 'Carcase', pret: 279, pretVechi: 0, stoc: 0, garantie: '24 luni', specs: 'Mid-Tower ATX, 4 ventilatoare incluse', popularitate: 84 },
-      { id: 15, sku: 'COOL-F36', nume: 'ARCTIC Freezer 36 Black', brand: 'ARCTIC', categorie: 'Răcire', pret: 169, pretVechi: 199, stoc: 13, garantie: '72 luni', specs: '2x 120mm PWM, AM4/AM5/LGA1700', popularitate: 93 },
-      { id: 16, sku: 'COOL-LF3', nume: 'ARCTIC Liquid Freezer III 240', brand: 'ARCTIC', categorie: 'Răcire', pret: 389, pretVechi: 0, stoc: 3, garantie: '72 luni', specs: 'Răcire lichidă AIO 240mm', popularitate: 85 }
+      { id: 1, sku: 'CPU-5600', nume: 'AMD Ryzen 5 5600 Box', brand: 'AMD', categorie: 'Procesoare', pret: 599, pretVechi: 699, stoc: 12, garantie: '36 luni', specs: '6 nuclee / 12 fire, 3.5 GHz, Socket AM4', popularitate: 98, imagineProdus: './img/gigaptx.jpeg' },
+      { id: 2, sku: 'CPU-7600', nume: 'AMD Ryzen 5 7600 Box', brand: 'AMD', categorie: 'Procesoare', pret: 949, pretVechi: 0, stoc: 8, garantie: '36 luni', specs: '6 nuclee / 12 fire, 3.8 GHz, Socket AM5', popularitate: 92, imagineProdus: './img/cpu-7600.jpg' },
+      { id: 3, sku: 'CPU-12400F', nume: 'Intel Core i5-12400F Box', brand: 'Intel', categorie: 'Procesoare', pret: 649, pretVechi: 729, stoc: 6, garantie: '36 luni', specs: '6 nuclee / 12 fire, 2.5 GHz, LGA1700', popularitate: 95, imagineProdus: './img/cpu-12400f.jpg' },
+      { id: 4, sku: 'GPU-4060', nume: 'ASUS Dual GeForce RTX 4060 8GB', brand: 'ASUS', categorie: 'Plăci video', pret: 1599, pretVechi: 1749, stoc: 5, garantie: '36 luni', specs: '8GB GDDR6, 128-bit, DLSS 3', popularitate: 97, imagineProdus: './img/gpu-4060.jpg' },
+      { id: 5, sku: 'GPU-7600', nume: 'Sapphire PULSE Radeon RX 7600 8GB', brand: 'Sapphire', categorie: 'Plăci video', pret: 1349, pretVechi: 0, stoc: 3, garantie: '36 luni', specs: '8GB GDDR6, RDNA 3, HDMI / 3x DP', popularitate: 86, imagineProdus: './img/gpu-7600.jpg' },
+      { id: 6, sku: 'GPU-4070S', nume: 'Gigabyte GeForce RTX 4070 SUPER 12GB', brand: 'Gigabyte', categorie: 'Plăci video', pret: 3299, pretVechi: 3599, stoc: 2, garantie: '36 luni', specs: '12GB GDDR6X, Windforce 3X', popularitate: 94, imagineProdus: './img/gpu-4070s.jpg' },
+      { id: 7, sku: 'MB-B550', nume: 'MSI B550-A PRO ATX', brand: 'MSI', categorie: 'Plăci de bază', pret: 529, pretVechi: 599, stoc: 9, garantie: '36 luni', specs: 'Socket AM4, DDR4, 2x M.2 NVMe', popularitate: 88, imagineProdus: './img/mb-b550.jpg' },
+      { id: 8, sku: 'MB-B650', nume: 'Gigabyte B650 GAMING X AX', brand: 'Gigabyte', categorie: 'Plăci de bază', pret: 899, pretVechi: 0, stoc: 4, garantie: '36 luni', specs: 'Socket AM5, DDR5, Wi-Fi 6E', popularitate: 89, imagineProdus: './img/mb-b650.jpg' },
+      { id: 9, sku: 'RAM-16D4', nume: 'Kingston FURY Beast 16GB (2x8GB) DDR4', brand: 'Kingston', categorie: 'Memorii RAM', pret: 219, pretVechi: 259, stoc: 18, garantie: '60 luni', specs: '3200 MHz, CL16, Dual-Channel', popularitate: 96, imagineProdus: './img/ram-16d4.jpg' },
+      { id: 10, sku: 'RAM-32D5', nume: 'Corsair Vengeance 32GB (2x16GB) DDR5', brand: 'Corsair', categorie: 'Memorii RAM', pret: 499, pretVechi: 0, stoc: 11, garantie: '60 luni', specs: '5600 MHz, CL36, AMD EXPO / XMP', popularitate: 91, imagineProdus: './img/ram-32d5.jpg' },
+      { id: 11, sku: 'SSD-980P', nume: 'Samsung 980 PRO 1TB NVMe M.2', brand: 'Samsung', categorie: 'SSD / Stocare', pret: 449, pretVechi: 519, stoc: 10, garantie: '60 luni', specs: 'PCIe 4.0 x4, citire 7000 MB/s', popularitate: 99, imagineProdus: './img/ssd-980p.jpg' },
+      { id: 12, sku: 'SSD-SN770', nume: 'WD Black SN770 1TB NVMe M.2', brand: 'Western Digital', categorie: 'SSD / Stocare', pret: 349, pretVechi: 0, stoc: 14, garantie: '60 luni', specs: 'PCIe 4.0, citire 5150 MB/s', popularitate: 90, imagineProdus: './img/ssd-sn770.jpg' },
+      { id: 13, sku: 'PSU-650W', nume: 'Seasonic B12 BC-650 650W', brand: 'Seasonic', categorie: 'Surse', pret: 319, pretVechi: 369, stoc: 7, garantie: '60 luni', specs: '80+ Bronze, ATX, protecții complete', popularitate: 87, imagineProdus: './img/psu-650w.jpg' },
+      { id: 14, sku: 'CASE-CC560', nume: 'Deepcool CC560 V2 Black', brand: 'Deepcool', categorie: 'Carcase', pret: 279, pretVechi: 0, stoc: 0, garantie: '24 luni', specs: 'Mid-Tower ATX, 4 ventilatoare incluse', popularitate: 84, imagineProdus: './img/case-cc560.jpg' },
+      { id: 15, sku: 'COOL-F36', nume: 'ARCTIC Freezer 36 Black', brand: 'ARCTIC', categorie: 'Răcire', pret: 169, pretVechi: 199, stoc: 13, garantie: '72 luni', specs: '2x 120mm PWM, AM4/AM5/LGA1700', popularitate: 93, imagineProdus: './img/cool-f36.jpg' },
+      { id: 16, sku: 'COOL-LF3', nume: 'ARCTIC Liquid Freezer III 240', brand: 'ARCTIC', categorie: 'Răcire', pret: 389, pretVechi: 0, stoc: 3, garantie: '72 luni', specs: 'Răcire lichidă AIO 240mm', popularitate: 85, imagineProdus: './img/cool-lf3.jpg' }
     ];
 
     var comenziInitiale = [
@@ -284,20 +283,37 @@
         setTimeout(function () { el.remove(); }, 260);
       }, 2800);
     }
-    
+
     /* ======================================================================
-       6. MAGAZIN, ILUSTRAȚII SVG & FILTRE
+       6. MAGAZIN, ILUSTRAȚII
        ====================================================================== */
     function svgCategorie(cat) {
       var s = 'var(--svg-stroke)', f = 'var(--svg-fill)', a = 'var(--accent)';
-      if (cat === 'Procesoare') return '<img class="imagine-produs" src="./img/nigga.jpg" alt="Procesor">';
-      if (cat === 'Plăci video') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="6" y="14" width="68" height="28" rx="4" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="26" cy="28" r="9" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="2"/><circle cx="52" cy="28" r="9" fill="var(--svg-bg)" stroke="' + s + '" stroke-width="2"/><rect x="16" y="42" width="26" height="4" rx="1" fill="' + a + '"/></svg>';
-      if (cat === 'Plăci de bază') return '<svg width="54" height="56" viewBox="0 0 64 64" fill="none"><rect x="12" y="6" width="40" height="52" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="18" y="14" width="16" height="16" rx="2" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="2"/><path d="M40 12v18M45 12v18M18 38h26M18 46h18" stroke="' + s + '" stroke-width="2"/></svg>';
-      if (cat === 'Memorii RAM') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="8" y="18" width="64" height="18" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="14" y="22" width="10" height="10" fill="var(--svg-bg)" stroke="' + s + '" stroke-width="1.5"/><rect x="28" y="22" width="10" height="10" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="1.5"/><rect x="42" y="22" width="10" height="10" fill="var(--svg-bg)" stroke="' + s + '" stroke-width="1.5"/><rect x="56" y="22" width="10" height="10" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="1.5"/><path d="M16 36v4M26 36v4M36 36v4M46 36v4M56 36v4M66 36v4" stroke="' + a + '" stroke-width="2"/></svg>';
-      if (cat === 'SSD / Stocare') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="10" y="18" width="60" height="20" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="18" y="23" width="16" height="10" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="1.5"/><rect x="40" y="23" width="18" height="10" fill="var(--svg-bg)" stroke="' + s + '" stroke-width="1.5"/><rect x="64" y="22" width="6" height="12" fill="' + a + '"/></svg>';
-      if (cat === 'Surse') return '<svg width="64" height="52" viewBox="0 0 72 56" fill="none"><rect x="8" y="10" width="56" height="36" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="30" cy="28" r="12" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="2"/><circle cx="30" cy="28" r="3" fill="' + s + '"/><rect x="48" y="18" width="10" height="6" fill="' + s + '"/><rect x="48" y="28" width="10" height="6" fill="' + a + '"/></svg>';
-      if (cat === 'Carcase') return '<svg width="52" height="56" viewBox="0 0 60 64" fill="none"><rect x="16" y="6" width="28" height="52" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="20" y="12" width="20" height="30" fill="var(--svg-bg)" stroke="' + s + '" stroke-width="1.5"/><circle cx="30" cy="50" r="3" fill="' + a + '"/></svg>';
-      return '<svg width="56" height="56" viewBox="0 0 64 64" fill="none"><rect x="10" y="10" width="44" height="44" rx="6" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="32" cy="32" r="15" fill="var(--svg-bg)" stroke="' + a + '" stroke-width="2"/><circle cx="32" cy="32" r="4" fill="' + s + '"/><path d="M32 17v11M32 36v11M17 32h11M36 32h11" stroke="' + s + '" stroke-width="2"/></svg>';
+      if (cat === 'Procesoare') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="20" y="8" width="40" height="40" rx="4" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="29" y="17" width="22" height="22" rx="2" stroke="' + a + '" stroke-width="2"/></svg>';
+      if (cat === 'Plăci video') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="6" y="14" width="68" height="28" rx="4" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="28" cy="28" r="7" stroke="' + a + '" stroke-width="2"/><circle cx="48" cy="28" r="7" stroke="' + s + '" stroke-width="2"/></svg>';
+      if (cat === 'Plăci de bază') return '<svg width="54" height="56" viewBox="0 0 64 64" fill="none"><rect x="12" y="6" width="40" height="52" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="20" y="14" width="12" height="12" stroke="' + a + '" stroke-width="2"/></svg>';
+      if (cat === 'Memorii RAM') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="8" y="18" width="64" height="18" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="16" y="23" width="8" height="8" fill="' + a + '"/><rect x="30" y="23" width="8" height="8" fill="' + a + '"/></svg>';
+      if (cat === 'SSD / Stocare') return '<svg width="70" height="52" viewBox="0 0 80 56" fill="none"><rect x="10" y="18" width="60" height="20" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><rect x="18" y="24" width="18" height="8" fill="' + a + '"/></svg>';
+      if (cat === 'Surse') return '<svg width="64" height="52" viewBox="0 0 72 56" fill="none"><rect x="8" y="10" width="56" height="36" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="46" cy="28" r="9" stroke="' + s + '" stroke-width="2"/></svg>';
+      if (cat === 'Carcase') return '<svg width="52" height="56" viewBox="0 0 60 64" fill="none"><rect x="16" y="6" width="28" height="52" rx="3" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="30" cy="22" r="5" stroke="' + a + '" stroke-width="2"/></svg>';
+      return '<svg width="56" height="56" viewBox="0 0 64 64" fill="none"><rect x="10" y="10" width="44" height="44" rx="6" fill="' + f + '" stroke="' + s + '" stroke-width="2"/><circle cx="32" cy="32" r="10" stroke="' + a + '" stroke-width="2"/></svg>';
+    }
+
+    function renderImagineProdus(p) {
+      if (p && p.imagineProdus) {
+        return '<img class="imagine-produs" data-cat="' + scapaHTML(p.categorie || '') + '" src="' + scapaHTML(p.imagineProdus) + '" alt="' + scapaHTML(p.nume || '') + '">';
+      }
+      return svgCategorie(p ? p.categorie : '');
+    }
+
+    function leagaFallbackImagini(container) {
+      if (!container) return;
+      container.querySelectorAll('img.imagine-produs').forEach(function (img) {
+        img.addEventListener('error', function () {
+          var cat = img.getAttribute('data-cat') || '';
+          img.outerHTML = svgCategorie(cat);
+        }, { once: true });
+      });
     }
 
     function deseneazaCategorii() {
@@ -346,7 +362,7 @@
           '<div>' +
             '<div class="poza-svg" style="cursor:pointer;" onclick="deschideDetaliiProdus(' + p.id + ')">' +
               (disc > 0 ? '<span class="tag-reducere">-' + disc + '%</span>' : '') +
-              svgCategorie(p.categorie) +
+              renderImagineProdus(p) +
               '<span class="cod-sku">' + scapaHTML(p.sku) + '</span>' +
             '</div>' +
             '<div class="card-meta"><span class="card-cat">' + scapaHTML(p.categorie) + '</span>' + badgeStoc + '</div>' +
@@ -365,15 +381,18 @@
           '</div>' +
         '</article>';
       }).join('');
+
+      leagaFallbackImagini(grid);
     }
 
     function deschideDetaliiProdus(id) {
       var p = gasesteProdus(id);
       if (!p) return;
       cantitateDetalii = 1;
-      document.getElementById('continut-modal-detalii').innerHTML =
+      var modalBody = document.getElementById('continut-modal-detalii');
+      modalBody.innerHTML =
         '<div style="display:flex; gap:18px; flex-wrap:wrap;">' +
-          '<div class="poza-svg" style="width:190px; height:150px; flex-shrink:0;">' + svgCategorie(p.categorie) + '<span class="cod-sku">' + scapaHTML(p.sku) + '</span></div>' +
+          '<div class="poza-svg" style="width:190px; height:150px; flex-shrink:0;">' + renderImagineProdus(p) + '<span class="cod-sku">' + scapaHTML(p.sku) + '</span></div>' +
           '<div style="flex:1; min-width:220px;">' +
             '<span class="card-cat">' + scapaHTML(p.categorie) + ' · ' + scapaHTML(p.brand) + '</span>' +
             '<h3 style="font-size:18px; margin:4px 0 8px;">' + scapaHTML(p.nume) + '</h3>' +
@@ -388,6 +407,7 @@
             '</div>' +
           '</div>' +
         '</div>';
+      leagaFallbackImagini(modalBody);
       deschideModal('modal-detalii');
     }
 
@@ -857,7 +877,7 @@
         if (p) Object.assign(p, date);
         arataToast('Produs actualizat.');
       } else {
-        produse.unshift(Object.assign({ id: Date.now(), popularitate: 80 }, date));
+        produse.unshift(Object.assign({ id: Date.now(), popularitate: 80, imagineProdus: '' }, date));
         arataToast('Produs adăugat.');
       }
       salveazaDate();
