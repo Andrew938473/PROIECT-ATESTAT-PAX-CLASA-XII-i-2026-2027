@@ -433,6 +433,7 @@
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 15px;
+
     }
 
     .card-produs {
@@ -759,3 +760,20 @@
       #modal-factura th { background: #f1f5f9 !important; color: #000000 !important; }
       #modal-factura td, #modal-factura th { border-color: #cbd5e1 !important; color: #000000 !important; }
     }
+
+    /* Imagini produse PiesePC */
+.poza-svg {
+  padding: 0;
+  overflow: hidden;
+  height: 180px; /* ajustează dacă vrei caseta mai mică/mare */
+  border-radius: inherit;
+}
+
+.poza-svg img,
+.poza-svg .imagine-produs {
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  object-position: center 20%; /* ajută la pozele portret */
+  display: block;
+}
